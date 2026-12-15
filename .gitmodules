@@ -1,6 +1,6 @@
 [submodule ".github"]
 	path = .github
-	url = https://github.com/MistWarp/.github.git
+	url = https://github.com/Turbo-IDE/.github.git
 [submodule "WarpTheme"]
 	path = WarpTheme
 	url = https://github.com/MistWarp/WarpTheme.git
