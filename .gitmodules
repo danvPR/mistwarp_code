@@ -18,10 +18,10 @@
 	url = https://github.com/Turbo-IDE/mistwarp
 [submodule "packager"]
 	path = packager
-	url = https://github.com/MistWarp/packager.git
+	url = https://github.com/Turbo-IDE/packager.git
 [submodule "scratch-audio"]
 	path = scratch-audio
-	url = https://github.com/MistWarp/scratch-audio.git
+	url = https://github.com/Turbo-IDE/scratch-audio.git
 [submodule "scratch-blocks"]
 	path = scratch-blocks
 	url = https://github.com/Turbo-IDE/scratch-blocks.git
