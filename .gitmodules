@@ -1,0 +1,42 @@
+[submodule ".github"]
+	path = .github
+	url = https://github.com/Turbo-IDE/.github.git
+[submodule "WarpTheme"]
+	path = WarpTheme
+	url = https://github.com/MistWarp/WarpTheme.git
+[submodule "api"]
+	path = api
+	url = https://github.com/danvPR/api.git
+[submodule "desktop"]
+	path = desktop
+	url = https://github.com/Turbo-IDE/desktop.git
+[submodule "docs"]
+	path = docs
+	url = https://github.com/Turbo-IDE/docs.git
+[submodule "mistwarp"]
+	path = mistwarp
+	url = https://github.com/Turbo-IDE/mistwarp
+[submodule "packager"]
+	path = packager
+	url = https://github.com/Turbo-IDE/packager.git
+[submodule "scratch-audio"]
+	path = scratch-audio
+	url = https://github.com/Turbo-IDE/scratch-audio.git
+[submodule "scratch-blocks"]
+	path = scratch-blocks
+	url = https://github.com/Turbo-IDE/scratch-blocks.git
+[submodule "scratch-gui"]
+	path = scratch-gui
+	url = https://github.com/Turbo-IDE/scratch-gui.git
+[submodule "scratch-paint"]
+	path = scratch-paint
+	url = https://github.com/Turbo-IDE/scratch-paint.git
+[submodule "scratch-render"]
+	path = scratch-render
+	url = https://github.com/Turbo-IDE/scratch-render.git
+[submodule "scratch-vm"]
+	path = scratch-vm
+	url = https://github.com/Turbo-IDE/scratch-vm
+[submodule "unpackager"]
+	path = unpackager
+	url = https://github.com/MistWarp/unpackager.git

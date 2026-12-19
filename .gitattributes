@@ -1,0 +1,6 @@
+# Store LF in the repo. Pins eol=lf so the system-wide core.autocrlf=true
+# on Windows no longer converts the working tree to CRLF or emits
+# "LF will be replaced by CRLF" warnings on every git add.
+* text=auto eol=lf
+*.sh text eol=lf
+*.bash text eol=lf
