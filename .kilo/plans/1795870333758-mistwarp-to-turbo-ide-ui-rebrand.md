@@ -48,7 +48,7 @@ Replace `defaultMessage`/hardcoded strings with English; add/verify vi values in
 - In `vi.json`, ensure keys `mw.editor.forkProject/forkConfirm/forkMarked/forkRequired/uploadForkedProject`, `gui.authorInfo.byUser`, and the coordinate-setting ids map to the Vietnamese text (most already do). Regenerate/verify with `translate-vi-final.js` if that is the build path.
 
 ### 3. Editor visible "MistWarp" → "Turbo-IDE"
-- Update `defaultMessage` (and any hardcoded JSX text) in the editor files listed above. Examples: `MistWarp home`→`Turbo-IDE home`, `MistWarp Project`→`Turbo-IDE Project`, `Save to MistWarp`→`Save to Turbo-IDE`, `Remix to MistWarp`→`Remix to Turbo-IDE`, `Rotur in MistWarp`→`Rotur in Turbo-IDE`, `MistWarp storage`→`Turbo-IDE storage`, chat strings, etc.
+- Update `defaultMessage` (and any hardcoded JSX text) in the editor files listed above. Examples: `MistWarp home`→`TurboShare`, `MistWarp Project`→`Turbo-IDE Project`, `Save to MistWarp`→`Save to Turbo-IDE`, `Remix to MistWarp`→`Remix to Turbo-IDE`, `Rotur in MistWarp`→`Rotur in Turbo-IDE`, `MistWarp storage`→`Turbo-IDE storage`, chat strings, etc.
 - `mw-project-metadata-modal.jsx:300,329` are plain string literals (`'MistWarp storage'`, `'Stored on MistWarp'`) — change to Turbo-IDE.
 
 ### 4. Community module visible "MistWarp" → "Turbo-IDE"
